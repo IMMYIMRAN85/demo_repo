@@ -1,1 +1,2 @@
-print('Hello Demo Repo')
+import sys
+print(sys.executable)
